@@ -6,7 +6,7 @@ Bring **you (the original supervisor) + multiple AIs (Meta Muse, ChatGPT, Claude
 
 > **Self-hosted, never shared**: everyone deploys to **their own free Cloudflare account** ($0/month within the free tier), with their own URL, database, and secrets — fully isolated from each other.
 
-![Muse War Room, Christmas edition: let your Muses argue, you be the referee](docs/war-room-christmas.en.png)
+![Muse War Room, New Year edition: let your Muses argue, you be the judge](docs/war-room-newyear.en.png)
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cheletomaleche/muse-war-room)
 

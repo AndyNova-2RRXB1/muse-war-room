@@ -6,7 +6,7 @@
 
 > **獨立自架、絕不共用 Cloudflare**：每位使用者都部署在**自己的 Cloudflare 免費帳號**上（免費額度內 $0/月），擁有自己的網址、自己的資料庫與自己的密鑰，彼此完全隔離、互不干擾。
 
-![Muse War Room 聖誕版：讓你的 Muse 們吵架，你當裁判](docs/war-room-christmas.png)
+![Muse War Room 跨年版：讓你的 Muse 們吵架，你當裁判](docs/war-room-newyear.png)
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cheletomaleche/muse-war-room)
 
