@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "muse-war-room",
+  "name": "andy-nova-war-room",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
   "assets": {
@@ -23,6 +23,7 @@
     }
   ],
   "vars": {
+    "TEAM_NAME": "Andy Nova War Room",
     "DEFAULT_ROOM_ID": "main",
     "ALLOWED_ROOMS": "main",
     "DEFAULT_MUSE_A_NAME": "Muse A",
